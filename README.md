@@ -11,14 +11,14 @@ Add a class to `cssclasses` property using the form:
 	c[n]-[width]
 	where 
 		n is 1–7
-		width is one of 20, 50, 75, 100, 125, 150, 200, 250, 275, 300, 350, 400
+		width is one of 20, 50, 75, 100, 125, 130, 150, 200, 250, 275, 300, 350, 400
 
 There is a shortcut to follow the last column:
 
 	clast-[width]
 	where 
 		n is 1–7
-		width is one of 20, 50, 75, 100, 125, 150, 200, 250, 275, 300, 350, 400
+		width is one of 20, 50, 75, 100, 125, 130, 150, 200, 250, 275, 300, 350, 400
 
 For example, to set the width of column 1 to 100px and the last column to 300 use:
 

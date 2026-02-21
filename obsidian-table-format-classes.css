@@ -58,6 +58,18 @@
   min-width: auto;
 }
 
+.c1-130 .markdown-rendered table th:nth-child(1), .c1-130 td:nth-child(1),
+.c1-130 .table-wrapper table.table-editor th:nth-child(1), .c1-130 td:nth-child(1) {
+  width: 130px;
+  min-width: auto;
+}
+
+.clast-130 .markdown-rendered table th:last-child, .clast-130 td:last-child,
+.clast-130 .table-wrapper table.table-editor th:last-child, .clast-130 td:last-child {
+  width: 130px;
+  min-width: auto;
+}
+
 .c1-150 .markdown-rendered table th:nth-child(1), .c1-150 td:nth-child(1),
 .c1-150 .table-wrapper table.table-editor th:nth-child(1), .c1-150 td:nth-child(1) {
   width: 150px;
@@ -200,6 +212,18 @@
 .clast-125 .table-wrapper table.table-editor th:last-child, .clast-125 td:last-child {
   width: 125px;
   min-width: 125px;
+}
+
+.c2-130 .markdown-rendered table th:nth-child(2), .c2-130 td:nth-child(2),
+.c2-130 .table-wrapper table.table-editor th:nth-child(2), .c2-130 td:nth-child(2) {
+  width: 130px;
+  min-width: 130px;
+}
+
+.clast-130 .markdown-rendered table th:last-child, .clast-130 td:last-child,
+.clast-130 .table-wrapper table.table-editor th:last-child, .clast-130 td:last-child {
+  width: 130px;
+  min-width: 130px;
 }
 
 .c2-150 .markdown-rendered table th:nth-child(2), .c2-150 td:nth-child(2),
@@ -346,6 +370,18 @@
   min-width: 125px;
 }
 
+.c3-130 .markdown-rendered table th:nth-child(3), .c3-130 td:nth-child(3),
+.c3-130 .table-wrapper table.table-editor th:nth-child(3), .c3-130 td:nth-child(3) {
+  width: 130px;
+  min-width: 130px;
+}
+
+.clast-130 .markdown-rendered table th:last-child, .clast-130 td:last-child,
+.clast-130 .table-wrapper table.table-editor th:last-child, .clast-130 td:last-child {
+  width: 130px;
+  min-width: 130px;
+}
+
 .c3-150 .markdown-rendered table th:nth-child(3), .c3-150 td:nth-child(3),
 .c3-150 .table-wrapper table.table-editor th:nth-child(3), .c3-150 td:nth-child(3) {
   width: 150px;
@@ -488,6 +524,18 @@
 .clast-125 .table-wrapper table.table-editor th:last-child, .clast-125 td:last-child {
   width: 125px;
   min-width: 125px;
+}
+
+.c4-130 .markdown-rendered table th:nth-child(4), .c4-130 td:nth-child(4),
+.c4-130 .table-wrapper table.table-editor th:nth-child(4), .c4-130 td:nth-child(4) {
+  width: 130px;
+  min-width: 130px;
+}
+
+.clast-130 .markdown-rendered table th:last-child, .clast-130 td:last-child,
+.clast-130 .table-wrapper table.table-editor th:last-child, .clast-130 td:last-child {
+  width: 130px;
+  min-width: 130px;
 }
 
 .c4-150 .markdown-rendered table th:nth-child(4), .c4-150 td:nth-child(4),
@@ -634,6 +682,18 @@
   min-width: 125px;
 }
 
+.c5-130 .markdown-rendered table th:nth-child(5), .c5-130 td:nth-child(5),
+.c5-130 .table-wrapper table.table-editor th:nth-child(5), .c5-130 td:nth-child(5) {
+  width: 130px;
+  min-width: 130px;
+}
+
+.clast-130 .markdown-rendered table th:last-child, .clast-130 td:last-child,
+.clast-130 .table-wrapper table.table-editor th:last-child, .clast-130 td:last-child {
+  width: 130px;
+  min-width: 130px;
+}
+
 .c5-150 .markdown-rendered table th:nth-child(5), .c5-150 td:nth-child(5),
 .c5-150 .table-wrapper table.table-editor th:nth-child(5), .c5-150 td:nth-child(5) {
   width: 150px;
@@ -778,6 +838,18 @@
   min-width: 125px;
 }
 
+.c6-130 .markdown-rendered table th:nth-child(6), .c6-130 td:nth-child(6),
+.c6-130 .table-wrapper table.table-editor th:nth-child(6), .c6-130 td:nth-child(6) {
+  width: 130px;
+  min-width: 130px;
+}
+
+.clast-130 .markdown-rendered table th:last-child, .clast-130 td:last-child,
+.clast-130 .table-wrapper table.table-editor th:last-child, .clast-130 td:last-child {
+  width: 130px;
+  min-width: 130px;
+}
+
 .c6-150 .markdown-rendered table th:nth-child(6), .c6-150 td:nth-child(6),
 .c6-150 .table-wrapper table.table-editor th:nth-child(6), .c6-150 td:nth-child(6) {
   width: 150px;
@@ -920,6 +992,18 @@
 .clast-125 .table-wrapper table.table-editor th:last-child, .clast-125 td:last-child {
   width: 125px;
   min-width: 125px;
+}
+
+.c7-130 .markdown-rendered table th:nth-child(7), .c7-130 td:nth-child(7),
+.c7-130 .table-wrapper table.table-editor th:nth-child(7), .c7-130 td:nth-child(7) {
+  width: 130px;
+  min-width: 130px;
+}
+
+.clast-130 .markdown-rendered table th:last-child, .clast-130 td:last-child,
+.clast-130 .table-wrapper table.table-editor th:last-child, .clast-130 td:last-child {
+  width: 130px;
+  min-width: 130px;
 }
 
 .c7-150 .markdown-rendered table th:nth-child(7), .c7-150 td:nth-child(7),
